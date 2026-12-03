@@ -63,7 +63,7 @@ The complete manual is available in [English](https://github.com/Pulse-Control/d
 
 ## License
 
-Daxut Workbench is free to use, for private and for commercial purposes. Selling, redistributing the extension's own code publicly or distributing modified versions requires permission. The full terms are in the license file shipped with the extension. Third-party components keep their own licenses; see `THIRD_PARTY_NOTICES.txt` in the package.
+Daxut Workbench is free to use, for private and for commercial purposes. Copying, modifying and redistributing the software or its source code is not permitted. The full terms are in the license file shipped with the extension.
 
 Oracle is a registered trademark of Oracle and/or its affiliates. Daxut Workbench is an independent project and is not affiliated with or endorsed by Oracle.
 
@@ -91,7 +91,7 @@ Daxut Workbench bringt SQL- und PL/SQL-Entwicklung sowie die tägliche DBA-Arbei
 
 > Die Oberfläche gibt es auf Deutsch und Englisch. Daxut Workbench folgt der Anzeigesprache von VS Code; die Einstellung `daxutWorkbench.language` wählt eine Sprache ausdrücklich.
 
-## Funktionen
+### Funktionen
 
 **Verbindungen**
 
@@ -126,7 +126,7 @@ Daxut Workbench bringt SQL- und PL/SQL-Entwicklung sowie die tägliche DBA-Arbei
 - Daten aus CSV- und Excel-Dateien in einem abgeschirmten Prozess importieren.
 - Die Workbench-Einstellungen als Datei sichern und übertragen, auf Wunsch mit Kennwort verschlüsselt.
 
-## Erste Schritte
+### Erste Schritte
 
 1. Erweiterung installieren und in der Befehlspalette **Daxut: Verbindung hinzufügen** ausführen.
 2. Verbinden und **Daxut: Neues SQL-Fenster** öffnen.
@@ -134,25 +134,25 @@ Daxut Workbench bringt SQL- und PL/SQL-Entwicklung sowie die tägliche DBA-Arbei
 
 Das vollständige Handbuch gibt es auf [Deutsch](https://github.com/Pulse-Control/daxut-workbench/blob/main/docs/handbuch.md) und [Englisch](https://github.com/Pulse-Control/daxut-workbench/blob/main/docs/manual.md).
 
-## Voraussetzungen
+### Voraussetzungen
 
 - Visual Studio Code 1.96 oder neuer auf dem Desktop (macOS, Windows oder Linux).
 - Zugang zu einer Oracle Database. Der Thin-Modus benötigt keinen Oracle Client, der Thick-Modus einen installierten Oracle Client.
 
-## Sicherheit und Datenschutz
+### Sicherheit und Datenschutz
 
 - Datenbankkennwörter liegen ausschließlich im Kennwortspeicher von VS Code. Der lokale Workbench-Zustand einschließlich SQL-Entwürfen und Verlauf wird verschlüsselt gespeichert.
 - Daxut Workbench verbindet sich direkt mit den konfigurierten Datenbanken. Es werden keine Daten an den Herausgeber oder an Dritte gesendet.
 - Exporte der Einstellungen enthalten nie Datenbankkennwörter.
 - Die Berechtigungen des Datenbankbenutzers bleiben die Sicherheitsgrenze auf dem Server.
 
-## Lizenz
+### Lizenz
 
-Daxut Workbench ist kostenlos nutzbar, privat und beruflich. Verkauf, öffentliche Weitergabe des eigenen Programmcodes und Verbreitung bearbeiteter Fassungen bedürfen einer Erlaubnis. Die vollständigen Bedingungen stehen in der mitgelieferten Lizenzdatei. Fremdkomponenten behalten ihre eigenen Lizenzen; siehe `THIRD_PARTY_NOTICES.txt` im Paket.
+Daxut Workbench darf kostenlos genutzt werden, privat und geschäftlich. Das Kopieren, Ändern und Weitergeben der Software oder ihres Quellcodes ist nicht gestattet. Die vollständigen Bedingungen stehen in der mitgelieferten Lizenzdatei.
 
 Oracle ist eine eingetragene Marke von Oracle und/oder verbundenen Unternehmen. Daxut Workbench ist ein unabhängiges Projekt und steht in keiner Verbindung zu Oracle.
 
-## Hilfe und Fehlermeldungen
+### Hilfe und Fehlermeldungen
 
 Fragen, Fehlermeldungen und Wünsche: [github.com/Pulse-Control/daxut-workbench/issues](https://github.com/Pulse-Control/daxut-workbench/issues)
 
@@ -163,7 +163,6 @@ Angaben gemäß § 5 DDG:
 Ralf Sommer<br>
 c/o POSTFLEX PFX-854-949<br>
 Emsdettener Straße 10<br>
-48268 Greven<br>
-Deutschland
+48268 Greven
 
 E-Mail: pulsecontrol.support@gmail.com

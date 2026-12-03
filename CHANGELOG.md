@@ -6,7 +6,7 @@ Release notes are maintained in German. / Die Versionshinweise werden auf Deutsc
 
 - Vorbereitung der Veröffentlichung im Visual Studio Marketplace: Herausgeber `PulseControl`, Marketplace-Beschreibung, Schlagwörter, Icon, Verweise auf das öffentliche Projekt-Repository für Fragen und Fehlermeldungen.
 - README als Marketplace-Seite auf Englisch und Deutsch mit Support und Impressum; vollständiges Handbuch in beiden Sprachen im öffentlichen Repository.
-- Lizenztext als Fassung 1.0 festgelegt.
+- Neue Lizenz als Endbenutzer-Lizenzvertrag (wie AIO Bridge): kostenlose Nutzung privat und geschäftlich; Kopieren, Ändern und Weitergeben der Software oder ihres Quellcodes nicht gestattet. Fremdkomponenten behalten ihre eigenen Lizenzen.
 - Interne Kompatibilitätshelfer für frühere Vorabversionen entfernt. Einstellungen und Verbindungen aus Vorabversionen lassen sich weiterhin über die Sicherung der Workbench-Einstellungen (**Daxut: Workbench-Einstellungen: …**) übernehmen.
 
 ## 0.71.7 – 26.11.2026
