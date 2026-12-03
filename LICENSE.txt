@@ -1,0 +1,77 @@
+DAXUT WORKBENCH – KOSTENLOSE PROPRIETÄRE NUTZUNGSLIZENZ
+Fassung 1.0, Stand 3. Dezember 2026
+Copyright (c) 2026 PulseControl. Alle vorbehaltenen Rechte bleiben erhalten.
+
+1. Geltungsbereich und Rechteinhaber
+
+Diese Lizenz betrifft ausschließlich die eigenen Programmteile, Dokumentation
+und eigenen Gestaltungselemente von Daxut Workbench sowie die zugehörigen
+Daxut-Datenübernahme-Helfer (zusammen „Software“). Rechteinhaber und Lizenzgeber
+ist der persönliche Herausgeber unter der Urheberbezeichnung „PulseControl“.
+„PulseControl“ bezeichnet hier keine eigenständige juristische Person.
+
+Fremdkomponenten sind von diesen Beschränkungen ausgenommen. Für sie gelten
+ausschließlich ihre jeweiligen Lizenzen und Hinweise; siehe Abschnitt 5.
+
+2. Kostenlose Nutzung
+
+Der Lizenzgeber gestattet die kostenlose, nicht ausschließliche Nutzung der
+rechtmäßig bezogenen Software für private und berufliche Zwecke, einschließlich
+der internen Nutzung in Unternehmen und anderen Organisationen. Dazu dürfen
+die Software installiert, ausgeführt und die für diese Nutzung erforderlichen
+Kopien und Sicherungskopien erstellt werden. Eine interne Verteilung der
+unveränderten Software innerhalb derselben Organisation ist erlaubt, sofern
+die Lizenz und die Fremdlizenzhinweise vollständig mitgegeben werden.
+
+Die Nutzung der Software zur Erbringung eigener entgeltlicher Leistungen,
+etwa Datenbankadministration, Beratung oder Entwicklung, ist zulässig. Dabei
+wird die Software selbst nicht an Kunden verkauft oder unterlizenziert.
+
+3. Vorbehaltene Verwertungsrechte
+
+Über die Rechte aus Abschnitt 2 und zwingende gesetzliche Befugnisse hinaus
+werden keine Rechte eingeräumt. Insbesondere bedürfen der Verkauf, die
+Vermietung, die entgeltliche Bereitstellung oder Unterlizenzierung der Software,
+die öffentliche Weiterverbreitung des eigenen Programmcodes sowie die
+Veröffentlichung oder Verbreitung bearbeiteter Fassungen der vorherigen
+ausdrücklichen Erlaubnis des Lizenzgebers. Dies gilt auch für die Übernahme
+eigener geschützter Programmteile in andere verbreitete Produkte.
+
+Links auf den offiziellen Marketplace-Eintrag und die offizielle Projektseite
+dürfen geteilt werden. Eine allgemeine Freigabe des eigenen Quellcodes oder
+eine Verpflichtung zu dessen Veröffentlichung ist mit dieser Lizenz nicht
+verbunden. Die technische Lesbarkeit ausgelieferter Dateien erweitert die
+eingeräumten Rechte nicht.
+
+4. Gesetzliche Befugnisse und frühere Lizenzen
+
+Zwingende gesetzliche Rechte bleiben unberührt, insbesondere zulässige
+Sicherungskopien, das Beobachten, Untersuchen und Testen des Programms sowie
+gesetzlich zulässige Dekompilierung zur Herstellung von Interoperabilität.
+Diese Lizenz schränkt auch zwingende Erschöpfungs- und Übertragungsregeln
+nicht ein. Bereits wirksam eingeräumte Rechte an früheren Versionen werden
+durch diesen Lizenztext nicht rückwirkend aufgehoben.
+
+5. Fremdkomponenten
+
+Die Software enthält Komponenten Dritter, unter anderem unter MIT, ISC,
+BSD-3-Clause, Apache-2.0, Python-2.0, Zlib und CC0. Die vollständigen Texte,
+Copyright-Hinweise und Zuordnungen stehen in THIRD_PARTY_NOTICES.txt und
+THIRD_PARTY_LICENSES.json sowie in den mitgelieferten Originaldateien.
+
+Die jeweiligen Lizenzen können weitergehende Rechte gewähren, einschließlich
+Bearbeitung, Weitergabe und kommerzieller Verwertung der Fremdkomponenten.
+Diese Rechte werden durch diese Daxut-Lizenz weder ersetzt noch eingeschränkt.
+Bei einem Widerspruch gehen für die betroffene Fremdkomponente ihre eigenen
+Lizenzbedingungen vor. Daraus entsteht keine entsprechende Freigabe der
+eigenen geschützten Daxut-Programmteile.
+
+6. Bereitstellung, Gewährleistung und Haftung
+
+Die Software wird kostenlos in ihrem vorhandenen Zustand bereitgestellt.
+Es werden keine vertragliche Garantie für bestimmte Eigenschaften und keine
+Verpflichtung zu Support, Wartung oder zukünftigen Updates übernommen.
+Gewährleistung und Haftung richten sich nach den anwendbaren gesetzlichen
+Bestimmungen. Zwingende Ansprüche, insbesondere wegen Vorsatzes, grober
+Fahrlässigkeit und Schäden an Leben, Körper oder Gesundheit, werden durch
+diese Lizenz nicht ausgeschlossen oder beschränkt.
