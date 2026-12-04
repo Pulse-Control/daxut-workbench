@@ -7,6 +7,11 @@ Release notes are maintained in German. / Die Versionshinweise werden auf Deutsc
 - Vorbereitung der Veröffentlichung im Visual Studio Marketplace: Herausgeber `PulseControl`, Marketplace-Beschreibung, Schlagwörter, Icon, Verweise auf das öffentliche Projekt-Repository für Fragen und Fehlermeldungen.
 - README als Marketplace-Seite auf Englisch und Deutsch mit Support und Impressum; vollständiges Handbuch in beiden Sprachen im öffentlichen Repository.
 - Neue Lizenz als Endbenutzer-Lizenzvertrag (wie AIO Bridge): kostenlose Nutzung privat und geschäftlich; Kopieren, Ändern und Weitergeben der Software oder ihres Quellcodes nicht gestattet. Fremdkomponenten behalten ihre eigenen Lizenzen.
+- Englische Oberfläche vervollständigt: Fenster **Blockierungen & lange SQL** (Tabtitel, Spalten, Rollen, Status und Uhrzeiten), Umschalter **Listenansicht/Detailansicht**, Platzhalter und Symbolarten der Gliederung im Programmfenster.
+- Ergebnistabellen bieten für die Zeilennummernspalte auch auf Englisch keinen Sortierknopf mehr an; Tooltip der Spaltensortierung vollständig übersetzt.
+- Der Knopf **Speichern unter …** im Programmfenster überlappt nicht mehr das folgende Symbol.
+- Datumswerte im Sitzungs-Explorer erscheinen in lesbarer lokaler Form statt als ISO-Zeichenkette; Zeitpunkte in **Connection Diagnostics** als „JJJJ-MM-TT hh:mm:ss UTC“.
+- Überschrift des Verbindungsdialogs zeigt den Produktnamen.
 - Interne Kompatibilitätshelfer für frühere Vorabversionen entfernt. Einstellungen und Verbindungen aus Vorabversionen lassen sich weiterhin über die Sicherung der Workbench-Einstellungen (**Daxut: Workbench-Einstellungen: …**) übernehmen.
 
 ## 0.71.7 – 26.11.2026

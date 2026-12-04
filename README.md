@@ -44,6 +44,8 @@ Daxut Workbench brings SQL and PL/SQL development and everyday DBA work for Orac
 
 - Blocking sessions and long-running SQL, top sessions, long operations, session explorer, invalid objects, SQL optimization and DBA tools for storage, statistics, permissions, backups, Data Guard and the alert log.
 
+!["Blocking & long SQL" window showing two lock chains of waiting sessions; the SQL preview shows the blocked UPDATE statement of the selected waiting session](https://raw.githubusercontent.com/Pulse-Control/daxut-workbench/main/docs/screenshots/en/blocking.png)
+
 ![Session explorer listing database user sessions; the detail page shows the running SQL of the selected session](https://raw.githubusercontent.com/Pulse-Control/daxut-workbench/main/docs/screenshots/en/session-explorer.png)
 
 **Import and settings**
@@ -138,6 +140,8 @@ Daxut Workbench bringt SQL- und PL/SQL-Entwicklung sowie die tägliche DBA-Arbei
 **Monitoring und DBA**
 
 - Blockierungen und lange SQL, Top Sessions, Long Ops, Sitzungs-Explorer, ungültige Objekte, SQL-Optimierung und DBA-Werkzeuge für Speicher, Statistiken, Berechtigungen, Sicherungen, Data Guard und das Alert-Log.
+
+![Fenster „Blockierungen & lange SQL“ mit zwei Sperrketten wartender Sitzungen; für die ausgewählte wartende Sitzung zeigt die SQL-Vorschau die blockierte UPDATE-Anweisung](https://raw.githubusercontent.com/Pulse-Control/daxut-workbench/main/docs/screenshots/blocking.png)
 
 ![Sitzungs-Explorer mit Benutzersitzungen der Datenbank; für die ausgewählte Sitzung zeigt die Detailseite das laufende SQL](https://raw.githubusercontent.com/Pulse-Control/daxut-workbench/main/docs/screenshots/session-explorer.png)
 
