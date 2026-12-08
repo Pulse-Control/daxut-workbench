@@ -126,6 +126,8 @@ Unter **Verbindungsfarbe** im Verbindungsdialog lässt sich eine **Eigene Farbe*
 
 Der Transportstatus erscheint im Verbindungsdialog und in den Tooltips von Verbindungsauswahl und Verbindungstab: **TLS (TCPS)** bzw. **Oracle-Net (AES / SHA-2)** bei bestätigter Verschlüsselung, **unverschlüsselt (TCP)** bei direkter Thin-TCP-Verbindung oder **Verschlüsselung nicht bestätigt**, wenn etwa Rechte für den Nachweis fehlen (das bedeutet nicht automatisch unverschlüsselt).
 
+Im Thick-Modus fragt die Workbench für den Nachweis nach der Anmeldung die Datenbank ab und wartet darauf höchstens 10 Sekunden. Unterbricht diese Prüfung die Sitzung, etwa bei sehr langsamer Verbindung, baut die Workbench die Verbindung einmal ohne Prüfung neu auf; der Status lautet dann **Verschlüsselung nicht bestätigt**.
+
 Mit `daxutWorkbench.requireEncryptedTransport` (Standard `false`) werden nur nachweislich verschlüsselte Verbindungen zugelassen; Thin-TCP wird bereits vor der Anmeldung abgewiesen. Die Regel gilt für neue Verbindungen einschließlich Zusatzsitzungen und Debugger. Ungültige TLS-Zertifikate und abgeschaltete Zertifikatsprüfung sind in beiden Modi Fehler.
 
 ### Sitzungen einer Verbindung

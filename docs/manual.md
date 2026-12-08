@@ -126,6 +126,8 @@ Under **Connection color** in the connection dialog, choose a **Custom color** o
 
 The transport status appears in the connection dialog and in the tooltips of the connection picker and connection tab: TLS (TCPS) or Oracle Net (AES / SHA-2) when encryption is confirmed, **unencrypted (TCP)** for a direct Thin TCP connection, or **encryption unconfirmed** when, for example, the privileges needed to verify it are missing (this does not automatically mean unencrypted).
 
+In Thick mode the workbench queries the database after sign-in to verify the transport and waits at most 10 seconds for it. If this check interrupts the session, for example on a very slow connection, the workbench reconnects once without the check; the status is then **encryption unconfirmed**.
+
 With `daxutWorkbench.requireEncryptedTransport` (default `false`), only connections with verified encryption are allowed; Thin TCP is rejected before sign-in. The rule applies to new connections, including additional sessions and the debugger. Invalid TLS certificates and disabled certificate checks are errors in both modes.
 
 ### Sessions of a connection
