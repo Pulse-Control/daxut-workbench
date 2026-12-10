@@ -191,6 +191,19 @@ The editor is based on CodeMirror with PL/SQL syntax, undo, search (**Ctrl/Cmd+F
 - `SPOOL`, `@file.sql` and other SQL*Plus commands are rejected in the SQL window. **Daxut: Open SQL*Plus Terminal** starts a locally installed SQL*Plus with `/nolog` (sign in there with `CONNECT`).
 - Auto-commit is off; see [Transactions](#transactions).
 
+### License notice for Oracle Diagnostics Pack and Tuning Pack
+
+Oracle Diagnostics Pack and Oracle Tuning Pack are licensable Enterprise Edition add-ons. According to the Oracle Licensing Information, even read-only access to their views and packages requires a license. The Workbench itself does not query these objects; the Session Explorer, execution plans, SQL optimization and DBA overviews use base-license views only.
+
+If your own SQL contains such objects, a notice listing the objects found appears before execution. This applies to SQL windows, scripts, result previews, the SQL console, large results, full export and the SQL optimization benchmark. Detected objects:
+
+- **Diagnostics Pack:** `V$ACTIVE_SESSION_HISTORY`, `DBA_HIST_*` (except `DBA_HIST_SNAPSHOT`, `DBA_HIST_DATABASE_INSTANCE`, `DBA_HIST_SNAP_ERROR`, `DBA_HIST_SEG_STAT`, `DBA_HIST_SEG_STAT_OBJ`, `DBA_HIST_UNDOSTAT`), `DBA_ADDM_*`, `DBMS_WORKLOAD_REPOSITORY`, `DBMS_ADDM`, `DBMS_PERF`, `DBMS_UMF`, `DBMS_AWRHUB`, `DBMS_WORKLOAD_REPLAY.COMPARE_PERIOD_REPORT` and the Streams views `DBA_STREAMS_TP_PATH_BOTTLENECK` and `DBA_STREAMS_TP_COMPONENT_STAT`.
+- **Tuning Pack:** `V$SQL_MONITOR`, `V$SQL_PLAN_MONITOR`, `DBMS_SQLTUNE` (except the SQL Tuning Set subprograms, which belong to Enterprise Edition), `DBMS_SQL_MONITOR`, `DBMS_AUTO_SQLTUNE`.
+- **Depending on content:** `DBA_ADVISOR_*` and `DBMS_ADVISOR` require a license only for ADDM (Diagnostics) or SQL Tuning Advisor and SQL Access Advisor (Tuning).
+- **Derived** (same data or feature, not named verbatim in the list): `GV$` and `V_$` variants, `CDB_HIST_*`, `AWR_ROOT_*`, `AWR_PDB_*`, `AWR_CDB_*`, `WRH$_*`, `DBMS_XPLAN.DISPLAY_AWR` and the `/*+ MONITOR */` hint.
+
+**Run anyway** runs the statement once. **Licensed – don't ask again for “…”** remembers the confirmed packs for this connection. **Daxut: Reset Management Pack License Warnings** clears all confirmations; `daxutWorkbench.managementPackWarning` turns the notice off entirely. Access through synonyms, custom views or dynamic SQL is not detected; licensing remains the responsibility of the database licensee.
+
 ### Editor bar and statement actions
 
 Navigation and statement actions share **one row** above the editor: Back/Forward, Definition/References, statement tools and **Go to routine / variable …**. When space is tight, labels give way to icons; tooltips show the shortcuts.
@@ -598,6 +611,7 @@ From the Command Palette, the tools menu or the Object Explorer overflow menu:
 | `daxutWorkbench.tnsColorRules` | four rules | color rules for TNS aliases |
 | `daxutWorkbench.sqlTrace.maxEntries` | 5000 | trace entries per connection (100–20000) |
 | `daxutWorkbench.sqlTrace.maxMemoryMiB` | 32 | trace memory per connection (1–128) |
+| `daxutWorkbench.managementPackWarning` | `true` | notice before SQL that accesses licensable Diagnostics Pack or Tuning Pack objects |
 | `daxutWorkbench.requireEncryptedTransport` | `false` | allow encrypted connections only |
 | `daxutWorkbench.format.keywordCase` | `upper` | keyword case when formatting |
 | `daxutWorkbench.format.tabWidth` | 2 | indentation width when formatting |
